@@ -378,7 +378,7 @@ export function SettingsPanel() {
                 Restore the seeded portfolio view
               </h3>
               <p className="mt-3 text-sm leading-6 text-ink-600">
-                Seeds demo records into only your account after confirmation. Your
+                Seeds fictional sample records into only your account after confirmation. Your
                 current tracker records are replaced transactionally.
               </p>
               <button

@@ -1,5 +1,10 @@
 # Internship OS
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+A self-hostable workspace for students to organize applications, target companies,
+networking contacts and weekly search goals in one place.
+
 Internship OS is a multi-user internship search workspace built with Next.js App Router, TypeScript, Tailwind CSS, Supabase Auth, and PostgreSQL.
 
 ## Features
@@ -33,10 +38,14 @@ server code through `HttpOnly` cookies.
 
 ## Local development
 
+You will need Node.js 22 or later (CI uses Node.js 22), npm, and access to your
+own Supabase project or a local Supabase stack. Docker is required for the
+local database test suite. Do not use anybody else’s production database.
+
 1. Install dependencies:
 
    ```bash
-   npm install
+   npm ci
    ```
 
 2. Copy `.env.example` to `.env.local` and provide your Supabase project URL
@@ -108,3 +117,18 @@ and quarterly restore drills.
 - Destructive operations require confirmation and affect only the signed-in user.
 - React safely escapes user-entered notes and text; no user content is rendered as HTML.
 - The service worker caches static assets only, never API responses or authenticated navigation responses.
+
+## Demo data
+
+The built-in demo is synthetic and is not a record of real applicants,
+recruiters, job offers or referral activity. Use synthetic records in issue
+reports, screenshots and local testing.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks and pull request guidance
+and [SECURITY.md](SECURITY.md) for responsible vulnerability reporting.
+
+The original project is licensed under the [MIT License](LICENSE). Third-party
+dependencies retain their own licenses and notices; see
+[docs/THIRD_PARTY_LICENSES.md](docs/THIRD_PARTY_LICENSES.md).
