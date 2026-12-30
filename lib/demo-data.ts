@@ -1,5 +1,6 @@
 import type { AppDataStore } from "@/lib/types";
 
+// Synthetic demonstration records. No real recruiter or applicant data.
 const DEMO_DATA: AppDataStore = {
   applications: [
     {
@@ -13,7 +14,7 @@ const DEMO_DATA: AppDataStore = {
       status: "Interview",
       oaReceived: true,
       interviewStage: "Technical Interview",
-      recruiterContact: "Alicia Gomez",
+      recruiterContact: "Demo Recruiter 1",
       referralStatus: "Received",
       followUpDate: "2026-07-10",
       resumeVersion: "Resume v4",
@@ -33,7 +34,7 @@ const DEMO_DATA: AppDataStore = {
       status: "OA Received",
       oaReceived: true,
       interviewStage: "None",
-      recruiterContact: "Mia Chen",
+      recruiterContact: "Demo Recruiter 2",
       referralStatus: "Requested",
       followUpDate: "2026-07-12",
       resumeVersion: "Resume v3",
@@ -53,7 +54,7 @@ const DEMO_DATA: AppDataStore = {
       status: "Applied",
       oaReceived: false,
       interviewStage: "None",
-      recruiterContact: "Jordan Lee",
+      recruiterContact: "Demo Recruiter 3",
       referralStatus: "None",
       followUpDate: "2026-07-09",
       resumeVersion: "Resume v4",
@@ -73,7 +74,7 @@ const DEMO_DATA: AppDataStore = {
       status: "Rejected",
       oaReceived: false,
       interviewStage: "Completed",
-      recruiterContact: "Priya Shah",
+      recruiterContact: "Demo Recruiter 4",
       referralStatus: "None",
       followUpDate: null,
       resumeVersion: "Resume v2",
@@ -93,7 +94,7 @@ const DEMO_DATA: AppDataStore = {
       status: "Offer",
       oaReceived: true,
       interviewStage: "Completed",
-      recruiterContact: "Devon Wright",
+      recruiterContact: "Demo Recruiter 5",
       referralStatus: "Received",
       followUpDate: null,
       resumeVersion: "Resume v4",
@@ -168,10 +169,10 @@ const DEMO_DATA: AppDataStore = {
   contacts: [
     {
       id: "contact-nina-openai",
-      name: "Nina Patel",
+      name: "Demo Contact 1",
       company: "OpenAI",
       role: "Research Engineer",
-      linkedInUrl: "https://www.linkedin.com/in/ninapatel",
+      linkedInUrl: "",
       connected: true,
       referralRequested: true,
       referralReceived: false,
@@ -182,10 +183,10 @@ const DEMO_DATA: AppDataStore = {
     },
     {
       id: "contact-omar-stripe",
-      name: "Omar Hassan",
+      name: "Demo Contact 2",
       company: "Stripe",
       role: "Software Engineer",
-      linkedInUrl: "https://www.linkedin.com/in/omarhassan",
+      linkedInUrl: "",
       connected: true,
       referralRequested: false,
       referralReceived: true,
@@ -196,10 +197,10 @@ const DEMO_DATA: AppDataStore = {
     },
     {
       id: "contact-sara-vercel",
-      name: "Sara Kim",
+      name: "Demo Contact 3",
       company: "Vercel",
       role: "Developer Relations Engineer",
-      linkedInUrl: "https://www.linkedin.com/in/sarakim",
+      linkedInUrl: "",
       connected: false,
       referralRequested: false,
       referralReceived: false,
@@ -210,10 +211,10 @@ const DEMO_DATA: AppDataStore = {
     },
     {
       id: "contact-eli-notion",
-      name: "Eli Brooks",
+      name: "Demo Contact 4",
       company: "Notion",
       role: "Backend Engineer",
-      linkedInUrl: "https://www.linkedin.com/in/elibrooks",
+      linkedInUrl: "",
       connected: true,
       referralRequested: true,
       referralReceived: true,
